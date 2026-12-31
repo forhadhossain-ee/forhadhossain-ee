@@ -29,7 +29,7 @@ I aim to show the problem, implementation, source code, how to reproduce the wor
 
 - [Portfolio](https://forhadhossain.me/) · [LinkedIn](https://www.linkedin.com/in/forhadhossain-ee/)
 - [Real Problems, Practical AI newsletter](https://www.linkedin.com/newsletters/7544245147597783040/)
-- [YouTube](https://www.youtube.com/@forhadhossain_ee) · [Google Scholar](https://scholar.google.com/citations?user=coTUF4kAAAAJ)
+- [YouTube](https://www.youtube.com/@forhadhossain_ee) · [Professional Instagram](https://www.instagram.com/forhad_hossain.ee/) · [Google Scholar](https://scholar.google.com/citations?user=coTUF4kAAAAJ)
 - [AURVELLEN — company website](https://aurvellen.dev/)
 
 *Real problems. Practical solutions.*
