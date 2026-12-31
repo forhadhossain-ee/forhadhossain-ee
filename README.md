@@ -1,41 +1,35 @@
-# Hi there, I'm Forhad Hossain 👋 ⚡
+# Forhad Hossain
 
-⚡ **Electrical Engineering Student** specializing in **Power Systems** at President University, Indonesia.  
-🛠️ Former **Site Supervisor** with 14 months of field operations experience in Qatar.
+**Applied AI · Electrical Engineering · Business Systems**
 
----
+Founder of [AURVELLEN](https://aurvellen.dev/) and Electrical Engineering student at President University, Indonesia. Previously a site supervisor in Qatar for 14 months.
 
-### 🌐 Connect & Portfolio
-- 🌍 **Live Website:** [forhadhossain.me](https://forhadhossain.me)
-- 💼 **LinkedIn:** [LinkedIn Profile](https://www.linkedin.com/in/forhadhossain-ee)
-- 🎓 **Google Scholar:** [Google Scholar Profile](https://scholar.google.com/citations?user=coTUF4kAAAAJ)
-- 📺 **YouTube:** [YouTube Channel](https://www.youtube.com/@forhadhossain-ee)
-- 📸 **Instagram:** [Instagram Profile](https://www.instagram.com/forhadhossain_ee)
+I am exploring how engineering thinking and AI-assisted development can solve practical problems: streamline business workflows, build useful software, and connect digital systems to real operations. I focus on problem definition, design, implementation and verification; these repositories document what I am building and learning.
 
----
+## Selected work
 
-### 🛠️ Engineering & Technical Skills
-- **Power Systems & Simulation:** ETAP, MATLAB, AutoCAD Electrical
-- **Programming & Embedded:** C, C++ (Arduino IoT Systems)
-- **Tools:** MS Excel (Engineering Calculations), Git/GitHub
+| Project | What you can inspect |
+|---|---|
+| [Founder portfolio](https://forhadhossain.me/) · [Source](https://github.com/forhadhossain-ee/forhadhossain-ee.github.io) | Live personal website and its version-controlled source. |
+| [Arduino projects](https://github.com/forhadhossain-ee/Arduino-projects) | Electrical engineering learning projects and embedded programming experiments. |
+| [C programming basics](https://github.com/forhadhossain-ee/c-programming-basics) | Five beginner programs covering arithmetic, conditionals, loops and arrays. |
 
----
+## Areas of focus
 
-### 📊 GitHub Stats
-![Forhad's GitHub Stats](https://github-readme-stats.vercel.app/api?username=forhadhossain-ee&show_icons=true&theme=tokyonight)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=forhadhossain-ee&layout=compact&theme=tokyonight)
+- **Applied AI:** AI-assisted development, automation and practical business systems.
+- **Software:** Web applications, APIs, cloud deployment and version control.
+- **Electrical engineering:** Power systems, embedded systems and engineering fundamentals.
+- **Real-world operations:** Lessons from construction and site supervision in Qatar.
 
-<!--
-**forhadhossain-ee/forhadhossain-ee** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## How I document projects
 
-Here are some ideas to get you started:
+I aim to show the problem, implementation, source code, how to reproduce the work, and evidence of results. Learning exercises and prototypes are distinct from production deployments. AI-assisted work is described openly. Client and company-private source repositories stay private unless approved for release.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Connect
+
+- [Portfolio](https://forhadhossain.me/) · [LinkedIn](https://www.linkedin.com/in/forhadhossain-ee/)
+- [Real Problems, Practical AI newsletter](https://www.linkedin.com/newsletters/7544245147597783040/)
+- [YouTube](https://www.youtube.com/@forhadhossain_ee) · [Google Scholar](https://scholar.google.com/citations?user=coTUF4kAAAAJ)
+- [AURVELLEN — company website](https://aurvellen.dev/)
+
+*Real problems. Practical solutions.*
