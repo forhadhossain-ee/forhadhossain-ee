@@ -2,9 +2,9 @@
 
 **Applied AI · Electrical Engineering · Business Systems**
 
-Founder of [AURVELLEN](https://aurvellen.dev/) and Electrical Engineering student at President University, Indonesia. Previously a site supervisor in Qatar for 14 months.
+I'm a Bangladeshi founder of [AURVELLEN](https://aurvellen.dev/) and a second-year Electrical Engineering student at President University, Indonesia. Before university, I worked in site supervision in Qatar for 14 months. Based in Indonesia, I build practical business solutions for the Qatar market remotely through Applied AI.
 
-I am exploring how engineering thinking and AI-assisted development can solve practical problems: streamline business workflows, build useful software, and connect digital systems to real operations. I focus on problem definition, design, implementation and verification; these repositories document what I am building and learning.
+I combine engineering thinking and AI-assisted development to streamline business workflows, build useful software, and connect digital systems to real operations. I focus on problem definition, design, implementation and verification; these repositories document what I am building and learning.
 
 ## Selected work
 
