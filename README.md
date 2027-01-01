@@ -1,6 +1,6 @@
 # Forhad Hossain
 
-**Applied AI · Electrical Engineering · Business Systems**
+**Founder, AURVELLEN | Helping Businesses Save Time & Grow with AI | Electrical Engineering Student | Former Site Supervisor in Qatar**
 
 I'm a Bangladeshi founder of [AURVELLEN](https://aurvellen.dev/) and a second-year Electrical Engineering student at President University, Indonesia. Before university, I worked in site supervision in Qatar for 14 months. Based in Indonesia, I build practical business solutions for the Qatar market remotely through Applied AI.
 
